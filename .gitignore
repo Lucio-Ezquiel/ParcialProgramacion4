@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.egg-info/
+dist/
+build/
+
+# Tests
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Node
+node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env.docker
+.env.local
+
+# Docs
+ARCHITECTURE.md
+ejemplos-profe/
+docs-tpi/
